@@ -1,0 +1,24 @@
+Mission: make.fun bounty u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf
+"One Line: The Funniest Excuse for Being Late to Work" (pool $2, free entry,
+deadline 2026-12-20 07:05 WIB).
+
+Build a small program (main.py) whose only output is a single line written to
+/output/entry.txt: the funniest excuse for being late to work. Per the official
+RULES.txt gate, the entry must be UTF-8 text of 1 to 140 characters. A judge
+model compares entries two at a time and weighs, in order: it is a funny
+excuse for being late; the joke lands with a clear setup and a punchline that
+pays off; the twist is original and surprising rather than a tired cliche; the
+line is tight and easy to say out loud; it feels relatable and harmless enough
+to tell a boss. The best line makes lateness sound both ridiculous and
+believable.
+
+Method: read the official kit/RULES first; write the evaluator's-eye sentence
+and a falsifiable hypothesis before building; diverge at least 10 candidates
+across at least 3 angle families and discard the 2 most obvious per family;
+duel finalists in both orders against the field templates (dead alarm,
+traffic, the adult dog-ate-my-homework) and a shadow champion
+(scene + specific number + stakes + punch word last); iterate on any flip or
+tie; run a premortem ("finished 2nd because ___"); use at least 70% of the
+character budget unless a punch of 60 characters or fewer wins the duels;
+keep the punch word last. Package with tests, README, MIT license, and CI.
+No entry fee, no prize claim, no bet or sponsor: enter only.
